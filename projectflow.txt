@@ -1,0 +1,3 @@
+1. Create a git and clone it in local.
+2. Create a file mycode.py. 
+Do a git add commit push before initializing dvc.
