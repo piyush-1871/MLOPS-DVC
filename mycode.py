@@ -11,8 +11,8 @@ data = {
 df = pd.DataFrame(data)
 
 ## Adding new row to the data
-# new_row_loc = {'Name':'V2', 'Age': 20, 'City': 'City1'}
-# df.loc[len(df.index)] = new_row_loc
+new_row_loc = {'Name':'V2', 'Age': 20, 'City': 'City1'}
+df.loc[len(df.index)] = new_row_loc
 
 ## Adding new row for V3
 # new_row_loc2 = {'Name':'V3', 'Age': 30, 'City': 'City2'}
