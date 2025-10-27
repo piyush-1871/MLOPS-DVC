@@ -1,3 +1,11 @@
 1. Create a git and clone it in local.
 2. Create a file mycode.py. 
-Do a git add commit push before initializing dvc.
+3. Do a git add commit push before initializing dvc.
+# pip install dvc
+4. Now do "dvc init" (creates .dvcignore, .dvc)
+5. Now do "mkdir S3" (creates a new S3 folder)
+6. Now we do "dvc remote add -d myremote S3"
+7. Next "dvc add data/" 
+   Now it will ask you to do: ("git rm -r --cached 'data'" and "git commit -m "stop tracking data"")
+   Because initially we were tracking data/ folder from git so now we remove it for DVC to handle.
+8. Again we do "dvc add data/" (creates data.dvc) then "git add .gitignore data.dvc"
